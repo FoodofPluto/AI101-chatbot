@@ -23,3 +23,33 @@ Deep learning still learned from labeled data, but now on much larger labeled da
 ## Large language models (2020s)
 
 Large language models now are trained on massive text corpora (not just labeled, lots of raw text), that handle even more computing, which allows for much larger models, which were aimed at language generation.
+
+## Visual Map of the AI timeline
+
+MID-1960s
+1. Symbolic AI (ELIZA)
+Hand-written rules and pattern matching
+
+Overpromising + brittle rules + limited computing
+
+1970s–1990s
+2. AI Winters
+Unmet expectations and declining funding
+
+More digital data + more computing power
+
+2000s
+3. Statistical AI
+Learning patterns from data
+
+Larger labeled datasets + GPUs + bigger models
+
+2010s
+4. Deep Learning
+Learning complex patterns through neural networks
+
+Massive text corpora + more compute + scaled models
+
+2020s
+5. Large Language Models
+Learning and generating human language at scale
